@@ -1,0 +1,527 @@
+@media (max-width: 1440px) {
+    /* Enjoy */
+    .enjoy__blast, .reviews__blast {
+        display: none;
+    }
+
+    /* Advantages */
+    .advantages__list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    /* Discover */
+    .discover__content {
+        gap: 20px;
+    }
+
+    .discover__title {
+        font-size: 42px;
+    }
+
+    .discover__text {
+        font-size: 18px;
+    }
+
+    .discover__img {
+        max-width: 400px;
+        max-height: 400px;
+    }
+
+    /* Enjoy */
+    .enjoy__title {
+        font-size: 42px;
+    }
+
+    .enjoy__text {
+        font-size: 18px;
+    }
+
+    .enjoy__list {
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+    }
+
+    .enjoy__item {
+        width: 100%;
+    }
+
+    .enjoy__item-img {
+        width: 100%;
+    }
+
+    /* Advantages */
+    .advantages__title {
+        font-size: 42px;
+    }
+
+    .advantages__text, .advantages-bottom__text {
+        font-size: 18px;
+    }
+
+    .advantages-bottom__title {
+        font-size: 28px;
+    }
+
+    /* Chance */
+    .chance__content {
+        gap: 16px;
+    }
+
+    .chance__title {
+        font-size: 42px;
+    }
+
+    .chance__text {
+        font-size: 18px;
+    }
+
+    .chance__img {
+        max-width: 260px;
+        max-height: 427px;
+    }
+
+    /* Reviews */
+    .reviews__title {
+        font-size: 42px;
+    }
+
+    .reviews__text {
+        font-size: 18px;
+    }
+
+    /* Subscribe */
+    .subscribe__title {
+        margin-bottom: 12px;
+        font-size: 42px;
+    }
+
+    .subscribe__text {
+        margin-bottom: 18px;
+        font-size: 18px;
+    }
+
+    .subscribe__form-btn {
+        font-size: 20px;
+    }
+
+    .subscribe__form-input {
+        font-size: 18px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 60px 0 60px;
+    }
+
+    .footer__inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-left {
+        gap: 10px;
+    }
+
+    .footer-right__list {
+        gap: 4px;
+    }
+
+    .footer-right__item:first-child {
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 920px) {
+    /* Header */
+    .header__list {
+        gap: 30px;
+    }
+
+    /* Hero */
+    .hero__suptitle {
+        font-size: 20px;
+    }
+
+    .hero__title, .reviews__item-quote {
+        font-size: 200px;
+    }
+
+    .hero__text {
+        font-size: 18px;
+    }
+
+    /* Discover */
+    .discover__content {
+        gap: 18px;
+    }
+
+    .discover__title {
+        font-size: 32px;
+    }
+
+    .discover__text {
+        font-size: 16px;
+    }
+
+    .discover__img {
+        max-width: 360px;
+        max-height: 360px;
+    }
+
+    /* Enjoy */
+    .enjoy__title {
+        margin-bottom: 8px;
+        font-size: 30px;
+    }
+
+    .enjoy__text {
+        margin-bottom: 16px;
+        font-size: 16px;
+    }
+
+    .enjoy__item-price {
+        margin-bottom: 9px;
+    }
+
+    /* Advantages */
+    .advantages__title {
+        margin-bottom: 8px;
+        font-size: 30px;
+    }
+
+    .advantages__text {
+        margin-bottom: 16px;
+        font-size: 16px;
+    }
+
+    .advantages__item {
+        padding: 24px 12px;
+    }
+
+    .advantages__item-img {
+        margin-bottom: 15px;
+    }
+
+    .advantages__item-title {
+        font-size: 24px;
+    }
+
+    .advantages__item-text, .advantages-bottom__text {
+        font-size: 16px;
+    }
+
+    .advantages-bottom__title {
+        margin-bottom: 12px;
+        font-size: 26px;
+    }
+
+    /* Chance */
+    .chance__title {
+        font-size: 30px;
+    }
+
+    .chance__text {
+        font-size: 16px;
+    }
+
+    /* Reviews */
+    .reviews__title, .reviews__item-name {
+        font-size: 30px;
+    }
+
+    .reviews__text {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .reviews__mobile-btns {
+        display: flex;
+    }
+
+    .reviews__item-prev-btn, .reviews__item-next-btn {
+        display: none;
+    }
+
+    /* Subscribe */
+    .subscribe__title {
+        margin-bottom: 8px;
+        font-size: 32px;
+    }
+
+    .subscribe__text {
+        margin-bottom: 12px;
+        font-size: 16px;
+    }
+
+    .subscribe__form-input {
+        font-size: 16px;
+        height: 55px;
+    }
+
+    .subscribe__form-btn {
+        font-size: 18px;
+        height: 55px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Header */
+    .header__logo {
+        font-size: 28px;
+    }
+
+    .header__list, .header__btns {
+        gap: 20px;
+    }
+
+    /* Hero */
+    .hero-section {
+        padding: 70px 0;
+    }
+
+    .hero__inner {
+        max-width: 450px;
+    }
+
+    .hero__suptitle {
+        font-size: 18px;
+    }
+
+    .hero__title {
+        font-size: 160px;
+    }
+
+    .hero__text {
+        font-size: 16px;
+    }
+
+    /* Discover */
+    .discover__inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .discover__content {
+        gap: 14px;
+    }
+
+    .discover__img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    /* Footer */
+    .footer-right {
+        flex-wrap: wrap;
+        gap: 28px 66px;
+    }
+}
+
+@media (max-width: 640px) {
+    /* Header */
+    .header__inner {
+        flex-wrap: wrap;
+        gap: 4px 52px;
+    }
+
+    .header__nav {
+        order: 3;
+    }
+
+    /* Hero */
+    .hero__inner {
+        max-width: 360px;
+    }
+
+    .hero__title,.reviews__item-quote {
+        font-size: 120px;
+    }
+
+    /* Advantages */
+    .advantages__item {
+        padding: 16px 8px;
+    }
+
+    .advantages__item-img {
+        margin-bottom: 10px;
+        max-width: 44px;
+        max-height: 44px;
+    }
+
+    .advantages__item-title {
+        font-size: 20px;
+    }
+
+    .advantages__item-text {
+        font-size: 14px;
+    }
+
+    /* Chance */
+    .chance__title {
+        font-size: 26px;
+    }
+
+    .chance__text {
+        font-size: 14px;
+    }
+
+    .chance__img {
+        max-width: 160px;
+        max-height: 327px;
+    }
+
+    /* Reviews */
+    .reviews__title, .reviews__item-name {
+        font-size: 26px;
+    }
+
+    .reviews__text, .reviews__item-text {
+        font-size: 14px;
+    }
+
+    /* Subscribe */
+    .subscribe__title {
+        font-size: 28px;
+    }
+
+    .subscribe__text, .subscribe__form-input {
+        font-size: 14px;
+    }
+
+    .subscribe__form-btn {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hero */
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero__inner {
+        max-width: 90%;
+    }
+
+    .hero__suptitle {
+        font-size: 16px;
+    }
+
+    .hero__title {
+        font-size: 80px;
+    }
+
+    .hero__text {
+        font-size: 14px;
+    }
+
+    .hero__btn {
+        font-size: 14px;
+    }
+
+    /* Discover */
+    .discover__title {
+        font-size: 30px;
+    }
+
+    .discover__text {
+        font-size: 14px;
+    }
+
+    .discover__btn  {
+        font-size: 14px;
+    }
+
+    /* Enjoy */
+    .enjoy__text {
+        font-size: 14px;
+    }
+
+    .enjoy__list {
+        grid-template-columns: 1fr;
+    }
+
+    .enjoy__item {
+        gap: 7px;
+    }
+
+    /* Advantages */
+    .advantages__title {
+        font-size: 30px;
+    }
+
+    .advantages__text, .advantages-bottom__text, .advantages-bottom__btn {
+        font-size: 14px;
+    }
+
+    .advantages-bottom__title {
+        font-size: 22px;
+    }
+
+    .advantages__list {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .advantages__item {
+        width: 100%;
+    }
+
+    /* Chance */
+    .chance__content {
+        gap: 12px;
+    }
+
+    .chance__img {
+        display: none;
+    }
+
+    /* Reviews */
+    .reviews__title {
+        margin-bottom: 8px;
+    }
+
+    .reviews__text {
+        margin-bottom: 20px;
+    }
+
+    .reviews__mobile-btns {
+        margin-bottom: 60px;
+    }
+
+    .reviews__mobile-prev-btn > img, .reviews__mobile-next-btn > img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .reviews__item-text {
+        margin-bottom: 14px;
+    }
+
+    .reviews__item-name {
+        font-size: 22px;
+    }
+
+    .reviews__item-profession {
+        margin-bottom: 20px;
+        font-size: 16px;
+    }
+
+    /* Subscribe */
+    .subscribe__title {
+        font-size: 34px;
+    }
+
+    .subscribe__text {
+        font-size: 18px;
+    }
+
+    .subscribe__form-input, .subscribe__form-btn {
+        padding: 8px 12px;
+        height: 50px;
+        font-size: 18px;
+    }
+}
